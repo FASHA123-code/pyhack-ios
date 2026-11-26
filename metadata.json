@@ -1,0 +1,6 @@
+{
+  "name": "NOVARIUS",
+  "description": "NOVARIUS for iOS 11.0 - 27.2 Beta utility and configuration tool.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
